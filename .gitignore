@@ -1,0 +1,3 @@
+# Ignore all .csv and .pkl files globally
+*.csv
+*.pkl
